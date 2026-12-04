@@ -8,7 +8,7 @@ const GROUPS = [
   { id: "rpn", cat: "Creators", name: "Roberto P. Nickson", handle: "rpn", reach: { instagram: 967000, tiktok: 494800, x: 63800, youtube: 42600 }, avatars: ["rpn"],
     videos: [["DVg-_5giapC", 65600000], ["DW4X4aAiRFF", 543000], ["DWsICUqCcpT", 260000], ["DVeGTOBkWaC", 107000, "RPN Tech"], ["DZdEP5eJXfQ", 106000]] },
   { id: "tommy", cat: "Creators", name: "Tommy Geoco", handle: "itsdesignertom", reach: { instagram: 280000, tiktok: 487200, youtube: 170000, x: 20000 }, avatars: ["itsdesignertom"],
-    videos: [["DfC3_uyAuWY", 184000], ["DfkaW_qSQi-", 62600], ["DdmCwCIhgyO", 54300], ["DfpVfJetdd4", 49400], ["DfSVFt-SoqE", 46300], ["Dc_mgAvu1sw", 31200], ["DcyrXDSJNMK", 30900], ["Dd4D10yxc_1", 30800], ["De12shFvbRD", 28900], ["DeKpWmpz5eX", 16200], ["DeZKz0CuQcK", 15300], ["DdCXu4cvyFB", 14000], ["DfxlKkTzF3E", 13600], ["DgF2cXavaCk", 13200], ["DegvV6SScj6", 12400], ["Dd_95hIJXv1", 12200], ["DdRlW0SN6fM", 11600], ["Dd8uzxiNZ0j", 11300], ["DfaFQbwyTBk", 11200], ["DfXUFTxBdfe", 10400], ["DgLPte-TylD", 9582], ["DfKxOKQP07L", 9152], ["Dc4iVrPhb7p", 8767], ["DfdKh5gypqO", 8622], ["DexDnIFhu5R", 8594], ["DeUjPTSumHR", 8492], ["DeC-HaES9Wo", 8372], ["DgQMfpxzgQj", 8272], ["DdGk0maRsas", 8145], ["DfGSbt8jbv0", 7957], ["Dcgy5iihDyn", 7827], ["DeSLBVxP92F", 7606], ["DffaVS4hnVC", 7459], ["DdWkevfuB90", 7242], ["DdoufHPtWnL", 6758], ["DeNYgN_S1y4", 6742], ["DdrPQYaBIh-", 6028], ["DgX-YpyNTOe", 5821], ["DfiGDBRvXya", 5696], ["Df97D5pBrbL", 4760], ["DgIYAqVh1r9", 4102]] },   // every posted video matched to its script; Instagram views read 5 Dec 2026
+    videos: [["DfC3_uyAuWY", 184000], ["DfkaW_qSQi-", 62600], ["DdmCwCIhgyO", 54300], ["DfpVfJetdd4", 49400], ["DfSVFt-SoqE", 46300], ["Dc_mgAvu1sw", 31200], ["DcyrXDSJNMK", 30900], ["Dd4D10yxc_1", 30800], ["De12shFvbRD", 28900], ["DeKpWmpz5eX", 16200], ["DeZKz0CuQcK", 15300], ["DdCXu4cvyFB", 14000], ["DfxlKkTzF3E", 13600], ["DgF2cXavaCk", 13200], ["DegvV6SScj6", 12400], ["Dd_95hIJXv1", 12200], ["DdRlW0SN6fM", 11600], ["Dd8uzxiNZ0j", 11300], ["DfaFQbwyTBk", 11200], ["DfXUFTxBdfe", 10400], ["DgLPte-TylD", 9582], ["DfKxOKQP07L", 9152], ["Dc4iVrPhb7p", 8767], ["DfdKh5gypqO", 8622], ["DexDnIFhu5R", 8594], ["DeUjPTSumHR", 8492], ["DeC-HaES9Wo", 8372], ["DgQMfpxzgQj", 8272], ["DdGk0maRsas", 8145], ["DfGSbt8jbv0", 7957], ["Dcgy5iihDyn", 7827], ["DeSLBVxP92F", 7606], ["DffaVS4hnVC", 7459], ["DdWkevfuB90", 7242], ["DdoufHPtWnL", 6758], ["DeNYgN_S1y4", 6742], ["DdrPQYaBIh-", 6028], ["DgX-YpyNTOe", 5821], ["DfiGDBRvXya", 5696], ["Df97D5pBrbL", 4760], ["DgIYAqVh1r9", 4102], ["tommy-a-6-year-old-designed-this-game", null, null, ""], ["tommy-claude-design-ad", null, null, ""], ["tommy-branding-vs-self-generating-interface", null, null, ""], ["tommy-why-research-can-be-the-wrong-hiring-fit", null, null, ""]] },   // every posted video matched to its script; Instagram views read 5 Dec 2026
   { id: "daniel-do", cat: "Creators", name: "Daniel Do", handle: "justdodani", reach: { instagram: 287000, tiktok: 213300, youtube: 21100 }, avatars: ["justdodani"],
     videos: [["DPbyCQvjMbz", 460000], ["DXewADRio3K", 269000], ["DOb2Co7jLV3", 173000], ["DOV2tz8DEBE", 172000], ["DOG8OnZjDaF", 158000], ["DPTvspADMAR", 151000], ["DZdEccwMUZw", 147000], ["DP6h_lmjFlR", 94600], ["DWE3DNYDPSq", 66700], ["DSfkziMDHpH", 59700], ["DQHqIgLDD63", 56500], ["DOjJJ_jjMEQ", 46700], ["DTijbzSDPSn", 43500], ["DPyzxppDN2b", 37700], ["DQ2CJeUjHYX", 34500], ["DXaK0ToEsc9", 31900], ["DXcvb6iEm0e", 27100], ["DPg18tnjExE", 25200], ["DQMkPPLDMqR", 25100], ["DXcPeKYCl8l", 22300], ["DSA8RbgDGWx", 22200], ["DOEIPZmjLZb", 20200], ["DRfMTcBjGkF", 20200], ["DRR7k-IjABe", 20000], ["DQCfGA1jKCG", 18800], ["DXbJSvqCm-h", 18500], ["DTyIJ_yjEbU", 18200], ["DbTYRKxsKix", 17800], ["DTs2CxcjL40", 17200], ["DZI0BsiswX9", 16000], ["DRXutlkDP-x", 15200], ["DWjXHg9jJdn", 14900], ["DS3QvD6DE5H", 14700], ["DYutfBTsURH", 14700], ["DR2hlGZjMJA", 14600], ["DQ7YoJgDBWe", 14000], ["DN8Rv9wDDeI", 13800], ["DZAx7XjsrKv", 9043], ["DYmuC6gsQ0l", 7986], ["DSF1LagDK5n", null]] },   // every video matched to its script in his project folder; Instagram views read 4 Dec 2026
   { id: "creators", group: true, cat: "Creators", name: "More creators", reach: { instagram: 538862, tiktok: 5400000 /* TikTok: Cole Gonzales, 5.4M, read 15 Nov 2026 */ }, avatars: ["hasnatcreates", "saturate.be", "shootsroman", "colewherld", "baurrovski", "artzenmedia", "marisa"],
@@ -548,16 +548,6 @@ if (canvas) {
 
   // Column kinds: n = one small tile wide, W = one big vertical wide, X = one big horizontal wide.
   // Row kinds: H big horizontal, V big vertical, h small horizontal, s small vertical (letters repeat per tile).
-  const COLS = ["X", "n", "W", "n", "X", "n", "W"];
-  const LAYOUT = [
-    ["H", "VV", "ssss", "H"],
-    ["s", "s", "s", "s", "s", "s", "s"],
-    ["V", "ss", "h", "V", "ss"],
-    ["s", "s", "s", "s", "s", "s", "s"],
-    ["VV", "H", "hh", "H"],
-    ["s", "s", "s", "s", "s", "s", "s"],
-    ["ss", "V", "h", "ss", "V"],
-  ];
   const tile = (r, big, wide) => {
     const a = link(r, big ? "tile tile--big" : "tile");
     a.append(frame(r, wide, !big));
@@ -568,16 +558,49 @@ if (canvas) {
     return a;
   };
   const cell = (k) => { const r = take(k); return r ? [r, k === "H" || k === "V", k === "H" || k === "h"] : null; };
-  const plan = LAYOUT.map((rows) => rows.map((row) => [...row].map(cell).filter(Boolean)).filter((cells) => cells.length));
-  // Anything left over (when more videos are added later) goes onto the column that suits it, shortest first.
-  const fits = { V: "W", H: "X", h: "W", s: "n" };
-  for (const k of ["V", "H", "h", "s"]) {
-    let c;
-    while ((c = cell(k))) {
-      const cols = COLS.map((kind, i) => i).filter((i) => COLS[i] === fits[k]).sort((x, y) => plan[x].length - plan[y].length);
-      plan[cols[0]].push([c]);
-    }
+
+  // The block is laid out as a square: as many columns as it takes for the width to match the height, with
+  // every video in it once. Each row goes onto whichever column is shortest, so the columns end level, and
+  // the block has to be crossed in full, in either direction, before anything comes round again.
+  const U = { c: 150, g: 22, cap: 30 };                                  // sizes the estimate is made in (the desktop ones)
+  const colW = { n: U.c, W: 2 * U.c + U.g, X: 4 * U.c + 3 * U.g };
+  const rowH = {                                                         // height of one row of each kind, with its gap
+    s: U.c * 16 / 9 + U.cap + U.g,
+    V: colW.W * 16 / 9 + U.cap + U.g,
+    h: colW.W * 9 / 16 + U.cap + U.g,
+    H: colW.X * 9 / 16 + U.cap + U.g,
+  };
+  const count = { V: queues.V.length, H: queues.H.length, h: queues.h.length, s: queues.s.length };
+  const noteCount = GROUPS.reduce((n, g) => n + ((typeof VOICES !== "undefined" && VOICES[g.id]) || []).length + (MESSAGES[g.id] || []).length, 0);
+  const NOTE_H = 150;                                                    // a testimonial's rough height
+  const area = count.s * colW.n * rowH.s + count.V * colW.W * rowH.V + count.h * colW.W * rowH.h + count.H * colW.X * rowH.H + noteCount * colW.W * NOTE_H;
+  const side = Math.sqrt(area);
+  const CYCLE = ["X", "n", "W", "n", "n", "W", "n"];
+  const COLS = [];
+  for (let i = 0, w = 0; ; i++) {
+    const k = CYCLE[i % CYCLE.length];
+    if (COLS.length >= 7 && w + colW[k] > side) break;
+    COLS.push(k); w += colW[k] + U.g;
   }
+  const wideCols = COLS.map((k, i) => i).filter((i) => COLS[i] !== "n");
+  const cols = COLS.map((kind) => ({ kind, big: [], small: [], h: kind === "n" ? 0 : (noteCount * NOTE_H) / wideCols.length }));
+  const shortest = (ok) => cols.filter(ok).sort((x, y) => x.h - y.h)[0];
+  const put = (col, k, n, big) => { const cells = []; for (let i = 0; i < n; i++) { const c = cell(k); if (c) cells.push(c); } (big ? col.big : col.small).push(cells); col.h += rowH[k]; };
+  // The opening view: a big horizontal on the first column with the two lead verticals under it.
+  if (queues.H.length) put(cols[0], "H", 1, true);
+  if (queues.V.length >= 2) put(cols[0], "V", 2, true);
+  const lead = cols[0].big.splice(0);
+  while (queues.H.length) put(shortest((c) => c.kind === "X"), "H", 1, true);
+  while (queues.V.length) { const col = shortest((c) => c.kind === "W" || (c.kind === "X" && queues.V.length >= 2)); put(col, "V", col.kind === "X" ? 2 : 1, true); }
+  while (queues.h.length) { const col = shortest((c) => c.kind === "W" || (c.kind === "X" && queues.h.length >= 2)); put(col, "h", col.kind === "X" ? 2 : 1, true); }
+  const need = { n: 1, W: 2, X: 4 };
+  while (queues.s.length) { const col = shortest((c) => need[c.kind] <= queues.s.length); put(col, "s", need[col.kind], false); }
+  // In each column the bigger rows are spread evenly through the small ones, starting at a different point per column.
+  const plan = cols.map((col, ci) => {
+    const big = shuffle(col.big), rows = [...col.small];
+    big.forEach((row, i) => rows.splice(Math.min(rows.length, Math.round(((i + ((ci * 0.37) % 1)) / big.length) * (col.small.length + 1)) + i), 0, row));
+    return ci === 0 ? [...lead, ...rows] : rows;
+  });
 
   // Testimonials (voice notes and messages) placed between rows of the wider columns, each one next to
   // that client's own videos: a gap scores for the client's tiles in the rows above and below it and in
@@ -590,7 +613,7 @@ if (canvas) {
   }
   const notes = [];
   while (sources.some((q) => q.length)) sources.forEach((q) => { if (q.length) notes.push(q.shift()); });
-  const noteCols = [0, 2, 4, 6];                       // the two X columns and the two W columns
+  const noteCols = wideCols;                           // testimonials sit in the wider columns
   const notesAt = plan.map(() => []);
   const idsIn = (ci, ri) => (plan[ci] && plan[ci][ri] ? plan[ci][ri].flatMap(([r]) => r.label ? [r.group.id, r.label] : [r.group.id]) : []);
   const near = (ci, after) => {
