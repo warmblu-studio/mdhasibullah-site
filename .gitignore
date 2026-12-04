@@ -6,3 +6,4 @@ _voice_src/
 *.m4a
 !audio/*.m4a
 videos_hq/
+_x-mock/
